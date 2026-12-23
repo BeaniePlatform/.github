@@ -21,8 +21,8 @@ You define your MongoDB models, validation, links, `Sensitive[T]` rules, field e
 ### Projects
 
 - **[Beanie](https://github.com/BeaniePlatform/beanie)** - Application-Aware Data Platform for Python (async `AsyncMongoClient` + `beanie.sync`, compiled Rust core `beanie-core`, Admin Panel, Frame & Charts, Notebooks, MCP server, Auth & RBAC).
-  - Beanie 3.0+ is source-available under [BSL 1.1](https://beanie.one/licensing/) (free for non-production use and free in production under $10M annual revenue and 250 people, no registration or license key required).
-  - Beanie 2 (`v2` branch) remains Apache-2.0.
+  - Beanie 3.x (including prereleases) is source-available under [BSL 1.1](https://beanie.one/licensing/) (free for non-production use, and free in production for organizations with less than USD 10,000,000 in annual gross revenue and fewer than 250 employees and contractors combined, including affiliates; no registration or license key required). Third-party components retain their respective licenses.
+  - Beanie 2.x and earlier Apache-licensed releases retain their existing Apache License 2.0 terms (`v2` branch).
 
 ### Links
 
